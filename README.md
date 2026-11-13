@@ -2,59 +2,64 @@
 
 # Hey, I'm Sourabh 👋
 
-### I build analytical software that makes markets, data, and ideas easier to explore.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=800&lines=Quantitative+Finance+%26+Research+Software;Financial+Modelling+%26+Market+Analytics;Turning+mathematical+ideas+into+working+systems" alt="Typing SVG" />
 
-I'm an **IPM student at IIM Bodh Gaya** building around **quantitative finance, financial modelling, markets, and data**.
+**IPM student at IIM Bodh Gaya**
 
-I enjoy taking ideas that usually live inside research papers, spreadsheets, or trading terminals and turning them into systems people can actually interact with.
+I build analytical software around quantitative finance, financial modelling, markets, and data. I enjoy understanding the mathematics behind an idea, implementing the underlying system, and making the result something people can explore.
 
 <p>
 <a href="https://www.sourabhpradhan.in/">Portfolio</a>
-&nbsp;•&nbsp;
+&nbsp;·&nbsp;
 <a href="https://www.sourabhpradhan.in/writing">Writing</a>
-&nbsp;•&nbsp;
+&nbsp;·&nbsp;
 <a href="https://linkedin.com/in/sourabh-pradhan07">LinkedIn</a>
-&nbsp;•&nbsp;
+&nbsp;·&nbsp;
 <a href="mailto:karbburn@gmail.com">Email</a>
 </p>
 
 </div>
 
+<div align="center">
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=karbburn&rank_icon=github&hide_title=true&show_icons=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=karbburn&rank_icon=github&hide_title=true&show_icons=true&theme=dark_github)
+
+</div>
+
 ---
 
-## Why I Build
+## What I Build
 
-Most of my projects start with a question.
+Most of my projects begin with a question:
 
-How should an option be priced?  
-What happens when the yield curve moves?  
-What is actually driving a stock?  
-How does a macroeconomic event transmit through markets?  
-What does a real transaction model look like?
+- How should an option be priced, and how does its risk change?
+- What happens to a bond portfolio when the yield curve moves?
+- What factors are actually driving market returns?
+- How do macroeconomic events transmit through financial markets?
+- How should a company be valued, or an acquisition financed?
 
-I like going underneath the interface, understanding the mathematics and assumptions, building the engine, and then making the result explorable.
+I enjoy working across the entire process: **research, mathematical modelling, data engineering, backend systems, and interactive interfaces.**
 
 > **Understand the model. Build the machinery. Make the result explorable.**
 
 ---
 
-# 🚀 Things I've Been Building
+# 🚀 Selected Projects
 
 ## 💼 Accord
 
-**Corporate finance & M&A transaction analysis**
+**Corporate Finance & M&A Transaction Analysis**
 
-[Live](https://accord.sourabhpradhan.in)
+[Live Platform](https://accord.sourabhpradhan.in)
 
 An India-focused transaction modelling platform connecting company analysis, valuation, deal structure, financing, synergies, pro forma statements, and EPS accretion in one connected model.
 
-- Driver-based forecasting and DCF valuation
-- WACC/CAPM and trading comparables
-- Sources & Uses, debt financing, purchase price allocation
-- Synergy modelling and three-statement pro forma analysis
-- EPS accretion / dilution and credit metrics
-- Scenario analysis, sensitivities, and deal-specific solvers
-- Calculation lineage and model diagnostics
+- Driver-based forecasting, DCF, WACC/CAPM, and trading comparables
+- Transaction structure, Sources & Uses, and debt financing
+- Purchase price allocation and synergy modelling
+- Three-statement pro forma analysis and EPS accretion/dilution
+- Scenario analysis, full-model sensitivities, and deal-specific solvers
+- Calculation lineage, diagnostics, and reproducible assumptions
 
 **Stack:** Python · FastAPI · Next.js · TypeScript · PostgreSQL · Supabase
 
@@ -62,17 +67,17 @@ An India-focused transaction modelling platform connecting company analysis, val
 
 ## 📊 Valence
 
-**Equity valuation & financial modelling workbench**
+**Equity Valuation & Financial Modelling Workbench**
 
-[Live](https://valence.sourabhpradhan.in)
+[Live Platform](https://valence.sourabhpradhan.in)
 
 A financial modelling platform connecting data ingestion, normalization, forecasting, valuation, accounting QA, and Excel model generation.
 
-- Driver-based 5-year three-statement forecasts
+- Driver-based five-year, three-statement forecasts
 - Base, Bull, and Bear scenarios
 - CAPM-based WACC and FCFF DCF
 - Reverse DCF and valuation sensitivities
-- Public comps and football-field valuation
+- Public comparables and football-field valuation
 - PE exit returns and IRR waterfall
 - Automated accounting and model QA
 - Dynamic 30-tab Excel model exporter
@@ -83,14 +88,14 @@ A financial modelling platform connecting data ingestion, normalization, forecas
 
 ## 📐 PathPricer
 
-**Option pricing, volatility, and risk**
+**Option Pricing, Volatility & Risk**
 
 [Live](https://pathpricer.sourabhpradhan.in) · [Source](https://github.com/karbburn/PathPricer)
 
-What started as a Monte Carlo vs Black-Scholes comparison grew into a broader options research platform.
+An options research platform that grew from a Monte Carlo vs Black-Scholes comparison into a broader pricing and risk workbench.
 
 - Black-Scholes-Merton pricing and Greeks
-- Five Monte Carlo estimators
+- Five Monte Carlo estimators and variance reduction
 - Implied volatility solving
 - P&L attribution and multi-leg strategies
 - Scenario stress testing
@@ -104,18 +109,17 @@ What started as a Monte Carlo vs Black-Scholes comparison grew into a broader op
 
 ## 📈 BondFactor
 
-**Fixed-income analytics for Indian Government Securities**
+**Fixed-Income Analytics for Indian Government Securities**
 
 [Live](https://bondfactor.sourabhpradhan.in) · [Source](https://github.com/karbburn/BondFactor)
 
-An interactive fixed-income platform for fitting the yield curve, measuring risk, and studying portfolio behaviour under curve scenarios.
+An interactive fixed-income platform for fitting yield curves, measuring bond risk, and studying portfolio behaviour under curve scenarios.
 
 - Nelson-Siegel-Svensson yield-curve fitting
 - Zero-coupon bootstrapping
 - Parallel shifts, steepeners, flatteners, twists, and butterflies
-- Duration and convexity
-- DV01 and Key Rate Duration
-- Portfolio scenario P&L
+- Duration, convexity, DV01, and Key Rate Duration
+- Portfolio-level scenario P&L
 
 **Stack:** Python · FastAPI · SciPy · Next.js · TypeScript · Supabase
 
@@ -123,11 +127,11 @@ An interactive fixed-income platform for fitting the yield curve, measuring risk
 
 ## 🌏 MacroPulse
 
-**Event-driven macro analysis for Indian markets**
+**Event-Driven Macro Analysis for Indian Markets**
 
 [Live](https://macropulse.sourabhpradhan.in) · [Source](https://github.com/karbburn/macropulse-in)
 
-A research platform for studying market behaviour around major Indian macroeconomic events.
+A research platform studying how Indian financial markets behave around major macroeconomic events.
 
 **RBI MPC · CPI · IIP · NIFTY 50 · USD/INR · India VIX · 10Y G-Sec**
 
@@ -139,7 +143,7 @@ Combines event windows, surprise analysis, market reactions, and interactive vis
 
 ## 💊 DistrictDx
 
-**Pharmaceutical market attractiveness across India**
+**Pharmaceutical Market Attractiveness Across India**
 
 [Live](https://districtdx.sourabhpradhan.in) · [Source](https://github.com/karbburn/DistrictDx)
 
@@ -153,15 +157,15 @@ Produces district-level **Overall, Chronic, and Acute** indices with current-sta
 
 ## 📉 Factor Exposure Analyzer
 
-**What's really driving your returns?**
+**What's Really Driving Your Returns?**
 
 [Live](https://factor-analyzer.sourabhpradhan.in) · [Source](https://github.com/karbburn/factor-exposure-api)
 
-Rolling factor regressions across the **NIFTY 500**.
+Rolling factor regressions across the **NIFTY 500**, estimating exposure to:
 
 **Market · Value · Momentum · Size · Volatility**
 
-The heavy analysis is pre-computed through GitHub Actions and served through a FastAPI backend for interactive exploration.
+Computationally intensive analysis is pre-computed through GitHub Actions and served through a FastAPI backend for interactive exploration.
 
 **Stack:** Python · Pandas · Statsmodels · Scikit-learn · FastAPI · Next.js · Supabase
 
@@ -169,11 +173,11 @@ The heavy analysis is pre-computed through GitHub Actions and served through a F
 
 ## 📉 NIFTY Gap Lab
 
-**From weekday gap probabilities to an options strategy**
+**From Weekday Gap Probabilities to an Options Strategy**
 
-[Live](https://nifty-opt-sim.onrender.com) · [Source](https://github.com/karbburn/nifty-option-simulator)
+[Live Simulator](https://nifty-opt-sim.onrender.com) · [Source](https://github.com/karbburn/nifty-option-simulator)
 
-A research and backtesting tool studying weekday-to-weekday NIFTY 50 gaps and turning those probabilities into systematic CE/PE trade rules.
+A research and backtesting tool studying weekday-to-weekday NIFTY 50 gaps and translating those observations into systematic CE/PE trade rules.
 
 - Weekday-pair gap probability analysis
 - Wilson confidence intervals and sample guards
@@ -188,7 +192,7 @@ A research and backtesting tool studying weekday-to-weekday NIFTY 50 gaps and tu
 
 ## 🔗 CorrShift
 
-**Detecting changing relationships across markets**
+**Detecting Changing Relationships Across Markets**
 
 [Live](https://corrshift.sourabhpradhan.in) · [Source](https://github.com/karbburn/correlations-anomaly-detector)
 
@@ -196,7 +200,7 @@ Tracks rolling relationships across:
 
 **NIFTY 50 · USD/INR · Gold · Brent Crude · 10Y G-Sec Yield · FII Net Flows**
 
-Uses rolling correlations and anomaly detection to surface periods where historically stable relationships begin behaving differently.
+Uses rolling correlations and anomaly detection to surface periods where historically stable market relationships begin behaving differently.
 
 **Stack:** Python · FastAPI · Next.js · D3.js
 
@@ -204,7 +208,7 @@ Uses rolling correlations and anomaly detection to surface periods where histori
 
 ## 📱 ClassWidget
 
-**Your timetable, on your home screen.**
+**Your Timetable, on Your Home Screen**
 
 [Source](https://github.com/karbburn/ClassWidget)
 
@@ -224,33 +228,22 @@ A Flutter Android scheduling app built around a simple idea: your next class sho
 
 # ✍️ Research & Writing
 
-I write technical notes alongside the software.
+I write technical notes alongside the software, mainly exploring the mathematics behind quantitative finance.
 
 The current series follows a progression through the foundations of mathematical finance:
 
 **Options → Brownian Motion → Geometric Brownian Motion → Itô Calculus → Black-Scholes → Risk-Neutral Pricing**
 
-### The series
+| Note | Subject |
+|---|---|
+| **What Exactly Is an Option?** | Calls, puts, payoffs, intrinsic value, and time value |
+| **The Language of Fluctuation** | Brownian motion and continuous uncertainty |
+| **The Geometry of Fluctuation** | Geometric Brownian Motion and multiplicative asset-price dynamics |
+| **The Extra Term** | Quadratic variation and Itô's Lemma |
+| **The Frontier of Certainty** | Dynamic replication, delta hedging, and the Black-Scholes PDE |
+| **The Measure of Arbitrage** | Girsanov's theorem, risk-neutral pricing, martingale measures, and market completeness |
 
-**What Exactly Is an Option?**  
-The mechanics of calls, puts, payoffs, intrinsic value, and time value.
-
-**The Language of Fluctuation**  
-Brownian motion and the mathematical language of continuous uncertainty.
-
-**The Geometry of Fluctuation**  
-Geometric Brownian Motion and multiplicative asset-price dynamics.
-
-**The Extra Term**  
-Quadratic variation and the emergence of Itô's Lemma.
-
-**The Frontier of Certainty**  
-Dynamic replication, delta hedging, the Black-Scholes PDE, and its transformation.
-
-**The Measure of Arbitrage**  
-Girsanov's theorem, risk-neutral pricing, martingale measures, and market completeness.
-
-### [Read my writings →](https://www.sourabhpradhan.in/writing)
+### [Explore the writing →](https://www.sourabhpradhan.in/writing)
 
 ---
 
@@ -258,19 +251,15 @@ Girsanov's theorem, risk-neutral pricing, martingale measures, and market comple
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,tailwind,postgres,flutter,dart,kotlin,docker,git,githubactions,vercel&perline=7" />
+<img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,tailwind,postgres,flutter,dart,kotlin,docker,git,githubactions,vercel&perline=13" alt="Technology stack icons" />
 
 </div>
 
-<p align="center">
-NumPy · Pandas · SciPy · Statsmodels · Scikit-learn · FastAPI · Supabase · Recharts · D3.js
-</p>
-
 ---
 
-# 🌱 Currently Curious About
+## 🌱 Currently Exploring
 
-Quantitative finance, volatility modelling, fixed income, market microstructure, financial modelling infrastructure, mathematical finance, and AI systems that are actually useful.
+Quantitative finance · Volatility modelling · Fixed income · Market microstructure · Financial modelling infrastructure · Mathematical finance · Applied AI
 
 ---
 
@@ -280,11 +269,11 @@ Quantitative finance, volatility modelling, fixed income, market microstructure,
 
 <p>
 <a href="https://www.sourabhpradhan.in/">Portfolio</a>
-&nbsp;•&nbsp;
+&nbsp;·&nbsp;
 <a href="https://github.com/karbburn">GitHub</a>
-&nbsp;•&nbsp;
+&nbsp;·&nbsp;
 <a href="https://linkedin.com/in/sourabh-pradhan07">LinkedIn</a>
-&nbsp;•&nbsp;
+&nbsp;·&nbsp;
 <a href="mailto:karbburn@gmail.com">Email</a>
 </p>
 
