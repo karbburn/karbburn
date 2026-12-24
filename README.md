@@ -38,7 +38,7 @@ Building tools for valuation, options pricing, fixed income, and market analytic
   <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/karbburn/karbburn/output/snake.svg" width="100%" />
 </picture>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=karbburn&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true&custom_title=Contribution%20Activity%20%E2%80%94%20Last%2031%20Days" width="98%" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=karbburn&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true&custom_title=Contribution%20Activity%20%E2%80%94%20Last%2031%20Days" width="98%" alt="Contribution activity graph" />
 
 </div>
 
