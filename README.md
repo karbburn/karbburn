@@ -9,6 +9,7 @@
 <p>
   <a href="https://www.sourabhpradhan.in/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.sourabhpradhan.in/writing"><img src="https://img.shields.io/badge/Writing-0d1117?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
+  <a href="https://orcid.org/0009-0008-8670-4514"><img src="https://img.shields.io/badge/ORCID-0009--0008--8670--4514-a6ce39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
   <a href="https://linkedin.com/in/sourabh-pradhan07"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:karbburn@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
@@ -17,9 +18,11 @@
 
 ---
 
-## ⚡ What I Build
+## ⚡ What I Do
 
-I turn quantitative finance ideas into working, explorable systems — across **valuation, options pricing, fixed income, macro analysis, and factor research**.
+I build analytical software around **quantitative finance, financial modelling, and market data** — understanding the mathematics behind an idea, implementing the system, and making the result explorable.
+
+Building tools for valuation, options pricing, fixed income, and market analytics — live at **[sourabhpradhan.in](https://www.sourabhpradhan.in/)**.
 
 > **Understand the model. Build the machinery. Make the result explorable.**
 
@@ -29,56 +32,73 @@ I turn quantitative finance ideas into working, explorable systems — across **
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=karbburn&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true&rank_icon=github&bg_color=0d1117" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=karbburn&theme=tokyonight&hide_border=true&background=0d1117" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karbburn/karbburn/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/karbburn/karbburn/output/snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/karbburn/karbburn/output/snake.svg" width="100%" />
+</picture>
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=karbburn&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true&custom_title=Contribution%20Activity" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=karbburn&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true&custom_title=Contribution%20Activity%20%E2%80%94%20Last%2031%20Days" width="98%" alt="Contribution activity graph" />
 
 </div>
 
 ---
 
-## 🚀 Selected Projects
+## 📄 Research
 
-| | Project | What it does |
-|---|---|---|
-| 💼 | **[Accord](https://accord.sourabhpradhan.in)** | India-focused M&A modelling: DCF, S&U, PPA, synergies, EPS accretion |
-| 📊 | **[Valence](https://valence.sourabhpradhan.in)** | Equity valuation workbench: 3-statement forecasts, DCF, 30-tab Excel export |
-| 📐 | **[PathPricer](https://pathpricer.sourabhpradhan.in)** | Options pricing: BS-M, Monte Carlo, Heston, SVI surfaces, hedging |
-| 📈 | **[BondFactor](https://bondfactor.sourabhpradhan.in)** | G-Sec yield curves, KRD, DV01, and curve scenario P&L |
-| 🌏 | **[MacroPulse](https://macropulse.sourabhpradhan.in)** | Indian market reactions around RBI MPC, CPI, IIP events |
-| 💊 | **[DistrictDx](https://districtdx.sourabhpradhan.in)** | Pharma market attractiveness across all 785 Indian districts |
-| 📉 | **[Factor Analyzer](https://factor-analyzer.sourabhpradhan.in)** | Rolling factor exposures across NIFTY 500 |
-| 🔗 | **[CorrShift](https://corrshift.sourabhpradhan.in)** | Detects changing correlations across markets |
-| 📱 | **[ClassWidget](https://github.com/karbburn/ClassWidget)** | Flutter timetable home-screen widgets |
+Preprints on agentic finance, delegated liquidity, and the governance of algorithmic discretion — all citable via DOI.
 
-<sub>Full descriptions, stack, and source links live on the <a href="https://www.sourabhpradhan.in/">portfolio</a>.</sub>
+| Year | Preprint | DOI |
+|:----:|----------|-----|
+| 2026 | **The Loyal Agent Leaks: Recommendation-Contingent Pricing in Agentic Commerce** | [10.20944/preprints202612.2385.v1](https://doi.org/10.20944/preprints202612.2385.v1) |
+| 2026 | **Delegated Liquidity: An Agent-based Model of Autonomous Financial Agents, Deposit Synchronization and Bank-level Liquidity Stress** | [10.2139/ssrn.7774659](https://doi.org/10.2139/ssrn.7774659) · [10.5281/zenodo.24433351](https://doi.org/10.5281/zenodo.24433351) |
+| 2026 | **Protocol Design and the Re-pricing of Payment Firms: Heterogeneous Evidence from Six Agentic-commerce Announcements** | [10.2139/ssrn.7774598](https://doi.org/10.2139/ssrn.7774598) · [10.5281/zenodo.24653888](https://doi.org/10.5281/zenodo.24653888) |
+| 2026 | **Rethinking Economic Delegation in Multi-Agent AI Systems: The Governance of Algorithmic Discretion** | [10.2139/ssrn.7805119](https://doi.org/10.2139/ssrn.7805119) |
+| 2026 | **The Emergence of Agentic Finance: Reimagining Financial Intermediation** | [10.2139/ssrn.7730362](https://doi.org/10.2139/ssrn.7730362) · [10.5281/zenodo.24365288](https://doi.org/10.5281/zenodo.24365288) |
+| 2026 | **Whose Agent? Loyalty, Steering, and the Market for Agentic Financial Advice** | [10.2139/ssrn.7794938](https://doi.org/10.2139/ssrn.7794938) |
+
+→ Full record: **[ORCID 0009-0008-8670-4514](https://orcid.org/0009-0008-8670-4514)**
 
 ---
 
-## ✍️ Research & Writing
+## ✍️ First-Principles Notes
 
-A first-principles series on the mathematics of options pricing:
+<p align="center">
+  <img src="https://img.shields.io/badge/Option-0d1117?style=flat-square&color=58a6ff" />
+  <b>→</b>
+  <img src="https://img.shields.io/badge/Brownian%20Motion-0d1117?style=flat-square&color=79c0ff" />
+  <b>→</b>
+  <img src="https://img.shields.io/badge/GBM-0d1117?style=flat-square&color=bc8cff" />
+  <b>→</b>
+  <img src="https://img.shields.io/badge/It%C3%B4's%20Lemma-0d1117?style=flat-square&color=d2a8ff" />
+  <b>→</b>
+  <img src="https://img.shields.io/badge/Black--Scholes%20PDE-0d1117?style=flat-square&color=f778ba" />
+  <b>→</b>
+  <img src="https://img.shields.io/badge/Risk--Neutral%20Pricing-0d1117?style=flat-square&color=3fb950" />
+</p>
 
-**Option → Brownian Motion → GBM → Itô → Black-Scholes → Risk-Neutral**
+<details>
+<summary><b>📖 Read the six-part derivation series →</b></summary>
 
-| Note | Subject |
-|---|---|
-| [What Exactly Is an Option?](https://www.sourabhpradhan.in/writing) | Payoffs, intrinsic & time value |
-| [The Language of Fluctuation](https://www.sourabhpradhan.in/writing) | Brownian motion |
-| [The Geometry of Fluctuation](https://www.sourabhpradhan.in/writing) | Geometric Brownian Motion |
-| [The Extra Term](https://www.sourabhpradhan.in/writing) | Itô's Lemma & quadratic variation |
-| [The Frontier of Certainty](https://www.sourabhpradhan.in/writing) | Delta hedging & Black-Scholes PDE |
-| [The Measure of Arbitrage](https://www.sourabhpradhan.in/writing) | Girsanov, martingales, completeness |
+<br/>
+
+1. **What Exactly Is an Option?** — payoffs, intrinsic & time value
+2. **The Language of Fluctuation** — Brownian motion
+3. **The Geometry of Fluctuation** — Geometric Brownian Motion
+4. **The Extra Term** — Itô's Lemma & quadratic variation
+5. **The Frontier of Certainty** — delta hedging & the Black–Scholes PDE
+6. **The Measure of Arbitrage** — Girsanov, martingales, completeness
+
+→ [Explore the writing](https://www.sourabhpradhan.in/writing)
+
+</details>
 
 ---
 
 ## 🛠️ Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,tailwind,postgres,flutter,dart,kotlin,docker,git,githubactions,vercel&perline=13" />
+  <img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,tailwind,postgres,flutter,dart,kotlin,docker,git,githubactions,vercel&perline=13" alt="Technology stack" />
 </p>
 
 ---
